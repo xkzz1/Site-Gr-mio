@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grêmio - Imortal Tricolor</title>
+
+    <!-- CSS do Bootstrap via CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+
+    <!-- Meu css-->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#home">
+                <span class="escudo">G</span> Grêmio
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#menuPrincipal">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#historia">História</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#curiosidades">Curiosidades</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contato">Contato</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <button class="btn btn-outline-light btn-sm ms-lg-3 mt-2 mt-lg-0" id="btnTema">
+                            <i class="bi bi-moon-stars-fill"></i> Tema
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="inicio py-5 mt-5">
+        <div class="container">
+            <div class="text-center py-5">
+                <span class="selo">IMORTAL TRICOLOR</span>
+                <h1 class="display-3 fw-bold mt-3">Grêmio Foot-Ball<br>Porto Alegrense</h1>
+                <p class="lead">Uma história de tradição, raça e paixão pelo futebol.</p>
+
+                <p class="mt-4">
+                    <i class="bi bi-clock text-info"></i> Agora são:
+                    <span id="relogio" class="fw-bold">00:00:00</span>
+                </p>
+
+                <a href="#historia" class="btn btn-light btn-lg mt-3">Conheça nossa história</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="curiosidades" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">O universo Tricolor</h2>
+                <p class="text-muted">Conheça um pouco mais sobre o Grêmio.</p>
+            </div>
+
+            <div class="row mt-4">
+                <!-- CARD 1 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-body text-center p-4">
+                            <div class="icone-card mb-3">
+                                <i class="bi bi-trophy-fill"></i>
+                            </div>
+                            <h5 class="card-title">Conquistas</h5>
+                            <p class="card-text text-muted">O clube possui uma trajetória marcada por títulos importantes no futebol brasileiro e internacional.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD 2 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-body text-center p-4">
+                            <div class="icone-card mb-3">
+                                <i class="bi bi-people-fill"></i>
+                            </div>
+                            <h5 class="card-title">Torcida</h5>
+                            <p class="card-text text-muted">A torcida gremista acompanha o time e demonstra sua paixão nas arquibancadas e em todos os lugares.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD 3 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-body text-center p-4">
+                            <div class="icone-card mb-3">
+                                <i class="bi bi-house-door-fill"></i>
+                            </div>
+                            <h5 class="card-title">Arena do Grêmio</h5>
+                            <p class="card-text text-muted">Inaugurada em 2012, a Arena do Grêmio é a casa do Tricolor, localizada em Porto Alegre.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="historia" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold">A história do Imortal</h2>
+
+            <div class="row align-items-center g-4">
+                <div class="col-md-6">
+                    <h4 class="mb-3">Desde 1903</h4>
+                    <p>O Grêmio Foot-Ball Porto Alegrense foi fundado em 15 de setembro de 1903, na cidade de Porto Alegre, no Rio Grande do Sul.</p>
+                    <p>Ao longo de sua história, o clube construiu uma identidade conhecida pela tradição, pela força de sua torcida e pela busca por grandes conquistas.</p>
+                    <p>Suas cores são azul, preto e branco, que formam o tradicional uniforme tricolor.</p>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="card shadow-sm border-0 text-center p-4">
+                        <h5>Contador de gols</h5>
+                        <p class="text-muted">Clique para simular um gol do Grêmio!</p>
+                        <p id="contador" class="display-4 fw-bold contador-numero">0</p>
+                        <div class="d-flex gap-2 justify-content-center flex-wrap">
+                            <button id="btnContar" class="btn btn-primary">
+                                <i class="bi bi-plus-circle"></i> Gol!
+                            </button>
+                            <button id="btnReiniciar" class="btn btn-outline-secondary">
+                                <i class="bi bi-arrow-clockwise"></i> Reiniciar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="py-5">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-3">Entre em contato</h2>
+            <p class="text-center text-muted mb-5">Deixe sua mensagem sobre o Imortal Tricolor.</p>
+
+            <div class="row justify-content-center">
+                <div class="col-md-8 col-lg-6">
+                    <div class="card shadow-sm border-0 p-4">
+                        <form id="formContato" novalidate>
+                            <div class="mb-3">
+                                <label class="form-label"><i class="bi bi-person"></i> Nome</label>
+                                <input type="text" class="form-control" id="nome" placeholder="Digite seu nome" required>
+                                <div class="invalid-feedback">Por favor, digite seu nome.</div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label"><i class="bi bi-envelope"></i> E-mail</label>
+                                <input type="email" class="form-control" id="email" placeholder="Digite seu e-mail" required>
+                                <div class="invalid-feedback">Digite um e-mail válido.</div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label"><i class="bi bi-chat-dots"></i> Mensagem</label>
+                                <textarea class="form-control" id="mensagem" rows="4" placeholder="Escreva sua mensagem" required></textarea>
+                                <div class="invalid-feedback">Escreva uma mensagem.</div>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary w-100 py-2">
+                                <i class="bi bi-send"></i> Enviar Mensagem
+                            </button>
+
+                            <div id="alertaSucesso" class="alert alert-success mt-3 d-none">
+                                Mensagem enviada com sucesso!
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+            <p class="mb-1 fw-bold">Grêmio Foot-Ball Porto Alegrense</p>
+            <p class="mb-1">Projeto desenvolvido para a disciplina de Programação Web I</p>
+            <p class="mb-0">1903 - Sempre Imortal</p>
+        </div>
+    </footer>
+
+    <!-- JS do Bootstrap via CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Meu JS-->
+    <script src="java.js"></script>
+</body>
+</html>
